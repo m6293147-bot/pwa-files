@@ -1,0 +1,23 @@
+{
+  "name": "العنكبوت للمعلومات | information-net",
+  "short_name": "العنكبوت",
+  "description": "عالمك المفضل للمعلومات التقنية، تطبيقات الجوال، والذكاء الاصطناعي",
+  "start_url": "/?utm_source=pwa",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2196f3",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "https://www.information-net.com/favicon.ico",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://www.information-net.com/favicon.ico",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["tech", "education", "entertainment"]
+}
